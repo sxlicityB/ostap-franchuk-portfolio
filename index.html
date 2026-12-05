@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ostap Franchuk — Portfolio v3a folded</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@300;400;500;600&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<style>
+body{margin:0;overflow-x:hidden;background:#FFFFFF;color:#0E0E0E;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0E0E0E}a:hover{color:#C21F18}
+.ph{width:280px;height:580px;border-radius:44px;background:#17171C;border:9px solid #2A2A31;box-shadow:0 0 0 2px #0E0E12,0 30px 60px rgba(14,14,18,.22);overflow:hidden;display:flex;flex-direction:column;flex:0 0 auto;color:#fff;font-family:'Hanken Grotesk',sans-serif}
+.bg{background:#26262D;border-radius:16px 16px 16px 5px;padding:9px 12px;font-size:12.5px;line-height:1.4}
+.bm{background:#2B6FD6;border-radius:16px 16px 5px 16px;padding:9px 12px;font-size:12.5px;line-height:1.4;align-self:flex-end;max-width:82%}
+.ct{font-family:'JetBrains Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.8px;color:#B4B4BD}
+.pill{background:#0D3D1C;color:#5EE38A;border-radius:99px;padding:3px 9px;font-size:11px;font-weight:700}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.tk{background:url(images/4d83fd3dd880590542f7a73ec4c15ea3.png) no-repeat;background-size:792px auto}
+.tkb{background:url(images/4d83fd3dd880590542f7a73ec4c15ea3.png) repeat-x;background-size:auto 100%}
+.skt{background:url(images/7959f0ec89646d630ae6f58741bb42e8.png) repeat-x;background-size:auto 100%}
+.fedge{background-image:url(images/efe401f5d6f08a5373b3499ba1afae70.png),url(images/3e5fcacadba22348268de26b822e4bd1.png);background-repeat:repeat-y,repeat-y;background-position:left top,right top;background-size:20px auto,20px auto}
+.fcap{background-image:url(images/b35a190396159578768f887d702d9ec7.png);background-repeat:repeat-x;background-size:auto 16px}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.flow{animation:flow 1.2s linear infinite}
+@keyframes flow{to{background-position:15px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="min-height: 100vh; overflow-x: hidden; position: relative">
+<div ref="{{ globeBoxRef }}" aria-hidden="true" style="position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; clip-path: inset(100% 0 0 0)"><img ref="{{ globeRef }}" src="images/e67538e1db840f666f8ed8192f75ad68.png" alt="" aria-hidden="true" style="position: absolute; top: 50%; right: 0; width: min(980px, 115vh); height: auto; transform: translate(58%, -50%) rotate(0deg); will-change: transform, opacity; opacity: 0; transition: opacity .6s ease"></div>
+
+<!-- NAV -->
+<nav aria-label="Main" style="position: absolute; top: 0; right: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 4px; padding: 20px 28px">
+  <a href="#h26" class="mono" style="font-size: 12px; font-weight: 700; text-decoration: none; padding: 12px 12px">2026</a>
+  <a href="#h25" class="mono" style="font-size: 12px; font-weight: 700; text-decoration: none; padding: 12px 12px">Explora</a>
+  <a href="#contact" class="mono" style="font-size: 12px; font-weight: 700; text-decoration: none; padding: 12px 16px; border: 1.5px solid #0E0E0E; border-radius: 99px">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div style="background: #F3EFE6">
+<section id="top" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px 56px; max-width: 1240px; margin: 0 auto; padding: 72px 32px 40px; box-sizing: border-box">
+  <div style="flex: 0 1 480px; min-width: 0; position: relative">
+    <div style="display: flex; justify-content: center">
+      <img src="images/044c73f0abcefa848a9bf881f5df82b4.png" alt="Portrait of Ostap Franchuk" style="width: min(480px, 100%); height: auto; display: block">
+    </div>
+  </div>
+  <div style="flex: 1 1 520px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px">
+    <h1 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(64px, 7.4vw, 118px); line-height: .95; letter-spacing: -.005em">Ostap Franchuk</h1>
+    <p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 520px; font-weight: 500">Decided to switch from classical dev to something more creative: product design &amp; UX/UI.</p>
+    <p style="margin: 0; font-size: 16.5px; line-height: 1.6; max-width: 500px; color: #44444A">Years of building apps taught me how things work. Two hackathons taught me I care more about how they feel. I'm looking for an opportunity where I can develop my creative side.</p>
+    <img src="images/c41168b94f5b7d2e5c8d3e6a31130d26.png" alt="" aria-hidden="true" style="width: min(440px, 90%); height: auto; margin-top: 18px; animation: bob 6s ease-in-out infinite">
+  </div>
+</section>
+</div>
+<div aria-hidden="true" style="position: relative; height: 0; z-index: 4">
+  <div style="position: absolute; left: 0; right: 0; top: 0; transform: translateY(-50%); display: flex; align-items: center; pointer-events: none">
+    <span style="flex: 1 1 0; height: 1px; background: #0E0E0E"></span>
+    <img src="images/284646630e07afe8849734dfe2e69ac1.png" alt="" style="flex: 0 0 auto; width: min(680px, 70vw); height: auto; display: block; margin: 0 -2px">
+    <span style="flex: 1 1 0; height: 1px; background: #0E0E0E"></span>
+  </div>
+</div>
+
+<!-- HACKATHON 2026 · PULSE -->
+
+
+<!-- HACKATHON 2025 -->
+<section id="h26" style="position: relative; padding: 80px 0 96px; background: #EEF4FD">
+  
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 72px; position: relative; isolation: isolate; background: #EEF4FD">
+
+    <div style="position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 14px; padding: 16px 0">
+      <div aria-hidden="true" style="position: absolute; inset: 0; background: #EEF4FD"></div>
+      
+      <span class="mono" style="position: relative; font-size: 12px; font-weight: 700">4FIS Hackathon · Česká spořitelna · George</span>
+      <h2 style="position: relative; margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(64px, 8.4vw, 128px); line-height: .92">Hackathon 2026</h2>
+      
+      <div style="position: relative; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 8px">
+        <a href="#pulse-map" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px; background: #0E0E0E; color: #fff; text-decoration: none; font-weight: 700; border-radius: 99px">Play with the map</a>
+        <a href="https://vladurka.github.io/BankaBezObrazovky/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 22px; border: 2px solid #0E0E0E; background: #FFFFFF; text-decoration: none; font-weight: 700; border-radius: 99px">Hackathon prototype
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+      <p style="margin: 0; font-size: 22px; font-weight: 600; max-width: 680px; line-height: 1.4">Pulse: a financial map that shows, at a glance, what affects your money, and why.</p>
+      <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #6A6A72">FOR EVERYDAY CLIENTS &amp; SMALL AND MID-SIZED FIRMS · MY ROLE: CREATIVE &amp; TEAM LEAD</span>
+    </div>
+
+    <div style="background: #FFFFFF; border: 2px solid #0E0E0E; box-shadow: 10px 10px 0 #C6D8F4; display: flex; flex-direction: column">
+    <div class="mono" style="background: #0E0E0E; color: #FFFFFF; padding: 14px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 700"><span>The brief</span><span style="color: #9CC0FF">„Za hranicemi bankovní aplikace“</span></div>
+    <div style="display: flex; flex-wrap: wrap; gap: 0">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 36px 36px 40px; border-right: 1.5px solid #0E0E0E">
+        <div style="display: flex; align-items: baseline; gap: 12px"><span style="font-family: 'Anton', sans-serif; font-size: 44px; line-height: 1; color: #1E5FD0">01</span><span style="font-family: 'Anton', sans-serif; font-size: 34px; line-height: 1">The challenge</span></div>
+        <p style="margin: 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.28; font-weight: 700; padding-left: 18px; border-left: 4px solid #1E5FD0">Imagine an entirely new way people interact with their bank. Go beyond screens, forms and traditional digital interfaces.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">In other words: look at banking UX from a completely different angle. Teams could pitch a concept, a service, a new kind of interaction or a prototype. A finished product wasn't the goal. Judges scored user value, originality and vision, experience quality, feasibility and storytelling.</p>
+      </div>
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 0; padding: 36px 36px 40px; background: #F6F9FF">
+        <div style="display: flex; align-items: baseline; gap: 12px; padding-bottom: 18px"><span style="font-family: 'Anton', sans-serif; font-size: 44px; line-height: 1; color: #1E5FD0">02</span><span style="font-family: 'Anton', sans-serif; font-size: 34px; line-height: 1">Opportunity areas</span></div>
+        <div style="display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1.5px solid #0E0E0E"><b style="font-size: 16px; flex: 1; color: #1E5FD0">How do we remove needless complexity, barriers and cognitive load?</b><span class="mono" style="font-size: 10.5px; font-weight: 700; color: #1E5FD0; white-space: nowrap">Our focus</span></div>
+        <div style="display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid rgba(14,14,14,.25)"><b style="font-size: 16px; flex: 1; color: #1E5FD0">How do we help people make the right decision at the right moment?</b><span class="mono" style="font-size: 10.5px; font-weight: 700; color: #1E5FD0; white-space: nowrap">Our focus</span></div>
+        <div style="display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid rgba(14,14,14,.25)"><span style="font-size: 16px; flex: 1">How can a bank help in moments of uncertainty, stress or big life changes?</span><span class="mono" style="font-size: 10.5px; font-weight: 700; white-space: nowrap">Also</span></div>
+        <div style="display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid rgba(14,14,14,.25)"><span style="font-size: 16px; flex: 1">How can a bank anticipate needs before clients ask?</span><span class="mono" style="font-size: 10.5px; font-weight: 700; white-space: nowrap">Also</span></div>
+                <div style="display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid rgba(14,14,14,.25); border-bottom: 1px solid rgba(14,14,14,.25)"><span style="font-size: 16px; flex: 1; color: #55555E">How can banking work outside traditional screens and apps?</span></div>
+      </div>
+    </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; position: relative">
+      <span class="mono" style="font-size: 12px; font-weight: 700; color: #1E5FD0">The core idea</span>
+      <p style="margin: 0; font-family: 'Anton', sans-serif; font-size: clamp(48px, 6.4vw, 96px); line-height: .95">Remove the mental load.</p>
+      <p style="margin: 0; font-size: clamp(18px, 1.7vw, 22px); font-weight: 600; color: #44444A">„Odstranit mentální zátěž“</p>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30; max-width: 760px">People carry their money in their heads: when the mortgage fixation ends, what they can afford, whether their savings are quietly losing value. Banking apps mostly show what already happened. Pulse shows what affects your money, loans and savings in one visual map you read in seconds. And whatever you'd otherwise work out with a calculator, you simply ask: the assistant does the math for you.</p>
+    <div data-dc-group="" aria-hidden="true" style="box-sizing: border-box; position: absolute; margin: 0px; left: -541px; top: 16px; width: 456px; height: 584px; z-index: 2"></div></div>
+
+    <div role="group" aria-label="Personas" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+      <button type="button" onClick="{{ setP }}" aria-pressed="{{ isP }}" style="{{ cardP }}"><span style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><span class="mono" style="font-size: 11px; font-weight: 700; color: #6A6A72">Persona · Osobní</span><sc-if value="{{ isP }}" hint-placeholder-val="{{ true }}"><span class="mono" style="font-size: 10.5px; font-weight: 700; color: #FFFFFF; background: #1E5FD0; padding: 4px 8px; border-radius: 99px">On the map</span></sc-if></span><b style="font-size: 22px">Jana, 29</b><span style="font-size: 15.5px; line-height: 1.55; color: #2A2A30">First mortgage, a loan and 100 000 Kč of savings on a current account. Wants to understand her money without spreadsheets or economic news.</span></button>
+      <button type="button" onClick="{{ setF }}" aria-pressed="{{ isF }}" style="{{ cardF }}"><span style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><span class="mono" style="font-size: 11px; font-weight: 700; color: #6A6A72">Persona · Firma</span><sc-if value="{{ isF }}" hint-placeholder-val="{{ false }}"><span class="mono" style="font-size: 10.5px; font-weight: 700; color: #FFFFFF; background: #1E5FD0; padding: 4px 8px; border-radius: 99px">On the map</span></sc-if></span><b style="font-size: 22px">Petr, carpentry workshop</b><span style="font-size: 15.5px; line-height: 1.55; color: #2A2A30">Nine employees. Late invoices, wages, VAT and the euro rate. He needs to see a cash problem before it hits payroll.</span></button>
+    </div>
+
+<!-- interactive map -->
+    <div id="pulse-map" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; position: relative">
+      <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #1E5FD0">Live · tap the map</span>
+        <h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: .95">The financial map</h3>
+<sc-if value="{{ isP }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: 18px">
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">The account list stays. The map adds relationships. Jana sits in the middle with her money around her: savings, mortgage, loan, spending. On the edge sit forces from the economy, like inflation, interest rates, food and energy prices.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">The thicker and redder a line, the harder that force hits. It works like a check-up at the doctor's: you see straight away what's healthy and what needs care.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44444A">Try it: tap <b>Úspory</b>, then <b>Hypotéka</b>. Then switch to <b>Firma</b> to see Petr's view.</p>
+        </div>
+        </sc-if>
+        <sc-if value="{{ isF }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 18px">
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">Same map, different centre. Petr's workshop sits in the middle, surrounded by its cash, revenue, receivables, machine loan and costs. On the edge: customer demand, a strong koruna, wages in the trade, interest rates and energy.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">Red lines are tomorrow's problems: overdue invoices and fast-rising wages. Petr sees a payroll or VAT gap months before it happens, not on payday.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44444A">Try it: tap <b>Pohledávky</b>, then <b>Silná koruna</b>. That's the path our live demo took.</p>
+        </div>
+        </sc-if>
+      </div>
+      <div style="flex: 2 1 640px; min-width: 0; background: #17171C; color: #FFFFFF; border-radius: 28px; padding: 22px; display: flex; flex-wrap: wrap; gap: 22px; box-shadow: 14px 14px 0 #C6D8F4, 14px 14px 28px rgba(0,0,0,.07), 0 0 22px rgba(0,0,0,.05); position: relative">
+        <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px; align-items: center">
+          <div role="group" aria-label="Osobní nebo firemní účet" style="display: flex; gap: 2px; padding: 4px; background: #222229; border: 1px solid rgba(255,255,255,.12); border-radius: 24px; width: 100%; max-width: 360px">
+            <button type="button" onClick="{{ setP }}" aria-pressed="{{ isP }}" style="{{ segP }}">Osobní</button>
+            <button type="button" onClick="{{ setF }}" aria-pressed="{{ isF }}" style="{{ segF }}">Firma</button>
+          </div>
+          <div style="width: 100%; overflow-x: auto; display: flex; justify-content: center">
+            <div style="width: 479px; height: 462px; flex: 0 0 auto; position: relative">
+              <div style="position: absolute; left: 0; top: 0; width: 342px; height: 330px; transform: scale(1.4); transform-origin: 0 0">
+                <sc-for list="{{ edges }}" as="e" hint-placeholder-count="12">
+                  <div aria-hidden="true" class="{{ e.cls }}" style="{{ e.style }}"></div>
+                </sc-for>
+                <sc-for list="{{ nodes }}" as="n" hint-placeholder-count="9">
+                  <button type="button" onClick="{{ n.pick }}" aria-label="{{ n.aria }}" aria-pressed="{{ n.sel }}" style="{{ n.style }}">
+                    <span style="{{ n.ring }}">{{ n.short }}</span>
+                    <b style="font-size: 8.5px; font-weight: 700; white-space: nowrap; color: #FFFFFF">{{ n.l }}</b>
+                    <small style="font-size: 7px; color: #B4B4BD; white-space: nowrap">{{ n.v }}</small>
+                  </button>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="flex: 1 1 260px; min-width: 0; background: #26262D; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 12px; align-self: stretch">
+          <span class="ct">{{ d.eyebrow }}</span>
+          <b style="font-size: 22px; line-height: 1.15">{{ d.title }}</b>
+          <sc-if value="{{ d.big }}" hint-placeholder-val="{{ true }}"><span style="font-size: 28px; font-weight: 700; letter-spacing: -.02em">{{ d.big }}</span></sc-if>
+          <sc-for list="{{ d.rows }}" as="r" hint-placeholder-count="3">
+            <div style="display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600"><span style="color: #E8E8EE">{{ r.k }}</span><span style="{{ r.style }}">{{ r.v }}</span></div>
+          </sc-for>
+          <sc-if value="{{ d.hasBars }}" hint-placeholder-val="{{ false }}"><span class="ct" style="margin-top: 4px">{{ d.barsTitle }}</span></sc-if>
+          <sc-for list="{{ d.bars }}" as="b" hint-placeholder-count="2">
+            <div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600"><span>{{ b.l }}</span><span>{{ b.v }}</span></div><div style="height: 6px; border-radius: 3px; background: #3A3A44; overflow: hidden"><div style="{{ b.style }}"></div></div></div>
+          </sc-for>
+          <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #D0D0D8">{{ d.note }}</p>
+          <sc-if value="{{ d.offer }}" hint-placeholder-val="{{ false }}"><span style="background: #1A2540; border: 1px solid rgba(90,162,255,.35); border-radius: 14px; padding: 10px 12px; font-size: 12.5px; font-weight: 700; color: #9CC4FF">✦ {{ d.offer }}</span></sc-if>
+          <sc-if value="{{ hasSel }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ clear }}" style="margin-top: auto; min-height: 44px; border: 1px solid rgba(255,255,255,.2); background: transparent; color: #FFFFFF; border-radius: 22px; font-weight: 700; font-size: 13px; cursor: pointer">Zpět na celou mapu</button></sc-if>
+        </div>
+      </div>
+    </div>
+
+    <div style="background: #0B2A5B; color: #FFFFFF; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: center">
+      <span class="mono" style="flex: 0 0 auto; font-size: 11.5px; font-weight: 700; color: #9CC0FF">Why it matters for the bank</span>
+      <p style="flex: 1 1 520px; min-width: 0; margin: 0; font-size: 18px; line-height: 1.5; font-weight: 500">Every next step the map suggests, a savings account, a mortgage adviser, refixation, factoring, is Česká spořitelna's own and one tap away. <b>Clients make their money decisions inside the ČS ecosystem</b>.</p>
+    </div>
+
+    <!-- assistant / shake switch -->
+    <div style="display: flex; flex-direction: column; gap: 32px">
+      <div role="tablist" aria-label="Pulse features" style="align-self: center; display: flex; gap: 4px; padding: 5px; background: #FFFFFF; border: 1.5px solid #0E0E0E; border-radius: 99px">
+        <button type="button" role="tab" aria-selected="{{ isMath }}" onClick="{{ setMath }}" style="{{ tabMath }}">Outsource the math</button>
+        <button type="button" role="tab" aria-selected="{{ isShake }}" onClick="{{ setShake }}" style="{{ tabShake }}">Shake to pay</button>
+      </div>
+      <sc-if value="{{ isMath }}" hint-placeholder-val="{{ true }}">
+    <!-- assistant -->
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: center">
+      <div style="flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px; position: relative">
+        <img src="images/9b06bf4808400817a7dd6b118d265399.png" alt="" aria-hidden="true" style="position: absolute; right: calc(100% + 3px); top: 50%; transform: translateY(-50%); width: clamp(800px, 88vw, 1200px); max-width: none; height: auto; opacity: .45; z-index: -1; pointer-events: none">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #1E5FD0">The assistant</span>
+        <h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: .95">Outsource the math</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">Instead of working it out in your head or with a calculator, you just ask. George runs a fixed calculation on your own account history and answers in one sentence. The AI only puts the result into words, and it never acts without asking.</p>
+        <div style="display: flex; flex-direction: column; gap: 0; border-top: 1.5px solid #0E0E0E">
+          <div style="display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid rgba(14,14,14,.2); font-size: 15px"><span class="mono" style="font-size: 11px; font-weight: 700; color: #0E0E0E; flex: 0 0 64px; padding-top: 2px">You</span><span>Ask a question, by voice or text</span></div>
+          <div style="display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid rgba(14,14,14,.2); font-size: 15px"><span class="mono" style="font-size: 11px; font-weight: 700; color: #0E0E0E; flex: 0 0 64px; padding-top: 2px">Bank</span><span>Forecasts the balance from your history</span></div>
+          <div style="display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid rgba(14,14,14,.2); font-size: 15px"><span class="mono" style="font-size: 11px; font-weight: 700; color: #0E0E0E; flex: 0 0 64px; padding-top: 2px">George</span><span>Answers in one sentence, then asks before doing anything</span></div>
+        </div>
+      </div>
+      <div style="flex: 0 1 auto; display: flex; flex-wrap: wrap; gap: 24px; justify-content: center">
+        <figure style="margin: 0; display: flex; flex-direction: column; gap: 18px; align-items: center; width: 280px">
+          <div class="ph">
+            <div style="padding: 26px 18px 8px"><div style="font-size: 21px; font-weight: 700">Váš George</div><div style="font-size: 10.5px; color: #8E8E98; margin-top: 3px">Jana · osobní účet</div></div>
+            <div style="flex: 1; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; justify-content: flex-end">
+              <div class="bm">Kolik si můžu dovolit za dovolenou v létě?</div>
+              <div class="bg">Když si budete od ledna odkládat 2 500 Kč měsíčně, v červenci budete mít 15 000 Kč. Splátka hypotéky i energie zůstanou v pohodě.</div>
+              <div style="background: #26262D; border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 8px">
+                <span class="ct">DOVOLENÁ · ODKLÁDÁNÍ</span>
+                <div aria-hidden="true" style="display: flex; align-items: flex-end; gap: 6px; height: 64px">
+                  <div style="flex: 1; height: 16%; background: #5AA2FF; border-radius: 3px"></div><div style="flex: 1; height: 32%; background: #5AA2FF; border-radius: 3px"></div><div style="flex: 1; height: 48%; background: #5AA2FF; border-radius: 3px"></div><div style="flex: 1; height: 64%; background: #5AA2FF; border-radius: 3px"></div><div style="flex: 1; height: 80%; background: #5AA2FF; border-radius: 3px"></div><div style="flex: 1; height: 100%; background: #5EE38A; border-radius: 3px"></div>
+                </div>
+                <div style="display: flex; justify-content: space-between; font-size: 9px; color: #B4B4BD"><span>led</span><span>čvc · 15 000 Kč</span></div>
+              </div>
+              <div class="bg">Mám spoření nastavit?</div>
+              <div style="display: flex; gap: 6px"><span style="background: #fff; color: #2B6FD6; border-radius: 16px; padding: 8px 12px; font-size: 12px; font-weight: 700">Ano, nastavit</span><span style="background: #2F2F37; border-radius: 16px; padding: 8px 12px; font-size: 12px; font-weight: 700">Ne</span></div>
+            </div>
+            <div style="height: 14px"></div>
+          </div>
+          <figcaption style="display: flex; flex-direction: column; gap: 4px; text-align: center"><b class="mono" style="font-size: 12px">A · “What can I afford?”</b><span style="font-size: 14.5px; line-height: 1.45; color: #3A3A42">Jana asks about a summer holiday and gets a plan in one sentence, with no calculator.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+      </sc-if>
+      <sc-if value="{{ isShake }}" hint-placeholder-val="{{ false }}">
+    <!-- shake to pay -->
+    <div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 88px; align-items: center; justify-content: center">
+      <div style="flex: 0 1 auto; display: flex; justify-content: center">
+        <figure style="margin: 0; display: flex; flex-direction: column; gap: 18px; align-items: center; width: 280px">
+          <div class="ph">
+            <div style="padding: 26px 18px 8px"><div style="font-size: 21px; font-weight: 700">Zatřes</div><div style="font-size: 10.5px; color: #8E8E98; margin-top: 3px">Poslat peníze zatřesením telefonu</div></div>
+            <div style="flex: 1; padding: 8px 12px 14px; display: flex; flex-direction: column; gap: 10px">
+              <div style="border-radius: 22px; border: 1px solid rgba(255,255,255,.2); background: linear-gradient(180deg, #5D2F80, #311A4A); padding: 14px 12px 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px">
+                <svg viewBox="0 0 300 170" aria-hidden="true" style="width: 100%; height: auto; display: block">
+                  <ellipse cx="150" cy="160" rx="90" ry="8" fill="rgba(10,10,50,.45)"></ellipse>
+                  <path d="M40 60 q-12 20 0 40 M24 50 q-18 30 0 60 M260 60 q12 20 0 40 M276 50 q18 30 0 60" fill="none" stroke="#F1C35A" stroke-width="4" stroke-linecap="round"></path>
+                  <g transform="rotate(-10 102 90)"><rect x="70" y="28" width="62" height="124" rx="13" fill="#E9EAFF"></rect><rect x="77" y="39" width="48" height="100" rx="7" fill="#2B6FD6"></rect></g>
+                  <g transform="rotate(10 198 90)"><rect x="166" y="28" width="62" height="124" rx="13" fill="#E9EAFF"></rect><rect x="173" y="39" width="48" height="100" rx="7" fill="#2B6FD6"></rect></g>
+                  <circle cx="150" cy="20" r="17" fill="#F1C35A"></circle><text x="150" y="26" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Kč</text>
+                </svg>
+                <b style="font-size: 15px">Spojeno: Tomáš Dvořák</b>
+                <span style="font-size: 11px; color: #DCD0EA; line-height: 1.4">Telefony k sobě, zatřást oběma najednou</span>
+              </div>
+              <div style="background: #26262D; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+                <span class="ct">POSLAT: TOMÁŠ DVOŘÁK</span>
+                <div style="font-size: 30px; font-weight: 700; text-align: center">500 <span style="font-size: 15px; color: #B4B4BD">Kč</span></div>
+                <div style="display: flex; gap: 6px"><span style="flex: 1; background: #FFFFFF; color: #2B6FD6; border-radius: 14px; padding: 10px; text-align: center; font-size: 12.5px; font-weight: 700">Poslat 500 Kč</span><span style="background: #2F2F37; border-radius: 14px; padding: 10px 12px; font-size: 12.5px; font-weight: 700">Zrušit</span></div>
+              </div>
+              <span style="font-size: 10px; color: #8E8E98; text-align: center; line-height: 1.4">Max. 1 000 Kč · peníze odejdou až po potvrzení obou stran</span>
+            </div>
+          </div>
+          <figcaption style="display: flex; flex-direction: column; gap: 4px; text-align: center"><b class="mono" style="font-size: 12px">B · Shake to pay</b></figcaption>
+        </figure>
+      </div>
+      <div style="flex: 0 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; position: relative">
+        <img src="images/2e03fb0b39f1ad6695d27b46686da571.png" alt="" aria-hidden="true" style="position: absolute; left: calc(100% + 2px); top: 50%; transform: translateY(-50%); width: clamp(800px, 88vw, 1200px); max-width: none; height: auto; opacity: .45; z-index: -1; pointer-events: none">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #1E5FD0">Money as a gesture</span>
+        <h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: .95">Shake to pay</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">Sending money is the most common thing people do in banking, and it still means screens and forms. With Pulse you hold two phones together and shake them at the same time. They pair, you type the amount, both sides confirm.</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44444A">No account number, no form. Up to 1 000 Kč, and nothing leaves until both people say yes.</p>
+      </div>
+    </div>
+      </sc-if>
+    </div>
+      <p class="mono" style="margin: 0; font-size: 11px; color: #6A6A72; text-align: center">Screens redrawn for this portfolio · sample data, fictional names</p>
+
+    <!-- principles -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 3px solid #0E0E0E">
+      <div style="padding: 24px 24px 24px 0; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Anton', sans-serif; font-size: 30px; color: #1E5FD0">01</span><b style="font-size: 18px">Add relationships, keep the list</b><span style="font-size: 15px; line-height: 1.55; color: #44444A">The map sits on top of familiar accounts and transactions. Nobody loses what they know.</span></div>
+      <div style="padding: 24px 24px 24px 0; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Anton', sans-serif; font-size: 30px; color: #1E5FD0">02</span><b style="font-size: 18px">AI tells, code counts</b><span style="font-size: 15px; line-height: 1.55; color: #44444A">Every number comes from a fixed calculation and every card says where its data comes from (the client's payments, ČSÚ, ČNB).</span></div>
+      <div style="padding: 24px 24px 24px 0; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Anton', sans-serif; font-size: 30px; color: #1E5FD0">03</span><b style="font-size: 18px">Warn early, offer the fix</b><span style="font-size: 15px; line-height: 1.55; color: #44444A">Savings losing value? A savings account is one tap away. Fixation ending? An adviser. The bank helps exactly when it's needed.</span></div>
+      <div style="padding: 24px 0; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Anton', sans-serif; font-size: 30px; color: #1E5FD0">04</span><b style="font-size: 18px">Beyond the screen</b><span style="font-size: 15px; line-height: 1.55; color: #44444A">The idea doesn't depend on buttons. Today a phone, tomorrow AR glasses or voice. A direction, not a product plan.</span></div>
+    </div>
+  <img src="images/ec5d7488dcd18f5cb51ebabf7512332e.png" alt="" aria-hidden="true" style="position: absolute; left: 46px; top: 950px; width: 1321px; max-width: none; height: auto; opacity: .16; pointer-events: none"></div>
+<img src="images/a32d55148d5fbc51fa5de29781eb25a6.png" alt="" style="position: absolute; top: 378px; width: 894px; height: 728px; z-index: 2; transform: rotate(-132deg) scaleX(-1); left: calc(50% + 261.5px)"><img src="images/6babe10273a123491478d18f975da5a8.png" alt="sdfvcxz" width="1224" height="1224" style="position: absolute; left: calc(50% + 624.5px); top: -158px; width: 885px; height: 1849px; transform: rotate(14deg) scaleY(-1); opacity: 0.26"></section>
+
+<!-- CONTACT -->
+<section id="h25" ref="{{ exploraRef }}" style="position: relative; padding: 0 0 110px; font-family: 'Inter', sans-serif">
+  <div aria-hidden="true" class="skt" style="position: absolute; left: 0; right: 0; top: 0; height: 520px; opacity: .2"></div>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 80px; position: relative">
+    <div style="min-height: 520px; display: flex; flex-direction: column; justify-content: center; gap: 14px; position: relative">
+      <span class="mono" style="font-size: 12px; font-weight: 700">Team project · 2026 · design thinking</span>
+      <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: clamp(64px, 8.4vw, 128px); line-height: .92">Explora</h2>
+      <p style="margin: 0; font-size: 21px; font-weight: 600; max-width: 600px; line-height: 1.4">A map of what's happening around you, so people meet through shared experiences.</p>
+      
+      
+    </div>
+
+    <!-- problem -->
+    <div style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+      <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <span class="mono" style="font-size: 12px; font-weight: 700; color: #4A6680">The problem · a paradox</span>
+        <p style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.02">Almost everyone uses apps to meet new people. Almost nobody is happy with them.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">Our audience is Gen Z: students, and especially those who moved abroad to study. They need and want to meet new people, but have almost no social network where they live.</p>
+        <p class="mono" style="margin: 0; font-size: 10.5px; color: #6A6A72">Sources: Morning Consult, The Forces Shaping Gen Z (2025) · Real Insurance, Real Relationships Report (2025)</p>
+      </div>
+      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 0; border-top: 3px solid #0E0E0E">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #6A6A72; padding: 14px 0 6px">What interviews told us</span>
+        <div style="display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(14,14,14,.2)"><span style="font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: 26px; color: #4A6680; flex: 0 0 34px">01</span><div><b style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em">No spontaneity</b><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #44444A">Most apps are pushing to text and wait, but not about actually meeting.</p></div></div>
+        <div style="display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(14,14,14,.2)"><span style="font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: 26px; color: #4A6680; flex: 0 0 34px">02</span><div><b style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em">Creating an event is hard</b><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #44444A">Competitors arent suitable for casual users for even creation</p></div></div>
+        <div style="display: flex; gap: 16px; padding: 14px 0"><span style="font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: 26px; color: #4A6680; flex: 0 0 34px">03</span><div><b style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em">But they'd go</b><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #44444A">People told us they would actually show up to spontaneous events or create their own, give nthe chance.</p></div></div>
+      </div>
+    </div>
+
+    <!-- the question + answer -->
+    
+
+    <!-- why it is built this way · folded paper -->
+    <div style="display: flex; flex-direction: column; filter: drop-shadow(8px 18px 22px rgba(20,30,40,.14))">
+      <div style="position: relative; background: #FFFFFF; margin: 0 3% 0 0; padding: clamp(32px, 4vw, 56px) clamp(28px, 4vw, 60px)">
+<div aria-hidden="true" class="fedge" style="position: absolute; top: 0; bottom: 0; left: -9px; right: -9px; pointer-events: none"></div><div aria-hidden="true" class="fcap" style="position: absolute; left: 0; right: 0; top: -6px; height: 16px; pointer-events: none"></div>
+<div style="position: relative; z-index: 1">
+    <div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+      <span class="mono" style="font-size: 12px; font-weight: 700; color: #4A6680">Why it's built this way</span>
+      <h3 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.035em; font-size: clamp(38px, 4vw, 56px); line-height: .95">Research shaped every screen</h3>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2A30">From the interviews we picked the three biggest problems and turned them into “How might we” questions. Each one became concrete decisions in the prototype.</p>
+    </div>
+
+</div>
+      </div>
+      <img src="images/d27f00aa6aaccc6ee81eb67e3a583bb4.png" alt="" aria-hidden="true" style="display: block; width: 100%; height: 96px; margin: -2px 0">
+      <div style="position: relative; background: #E3E8ED; margin: 0 0 0 3%; padding: clamp(32px, 4vw, 56px) clamp(28px, 4vw, 60px)">
+<div aria-hidden="true" class="fedge" style="position: absolute; top: 0; bottom: 0; left: -9px; right: -9px; pointer-events: none"></div>
+<div style="position: relative; z-index: 1">
+    <div style="display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center; justify-content: center">
+      <div style="flex: 0 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #6A6A72">HMW #1 · Safety</span>
+        <b style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 300; letter-spacing: -0.03em">How might we make people feel safe going to an event with strangers?</b>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2A2A30">People trust an event more when they know who they're going with, and where. Meeting strangers is sensitive, so this got a lot of our time.</p>
+        <ul style="margin: 0; padding-left: 20px; font-size: 15.5px; line-height: 1.8; color: #2A2A30"><li>See the organiser and attendees <b>before</b> you join</li><li>Cancel your attendance in one tap</li><li>Use the whole app without registering: an account shouldn't be a barrier to meeting</li></ul>
+      </div>
+      <img src="images/a49ff9ed86b2385cf83e0bdbc78f954b.png" alt="Explora event detail screen with organiser, attendees and a Join button" style="width: 250px; height: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(14,14,18,.18)">
+    </div>
+</div>
+      </div>
+      <img src="images/d239096d8d4a9d48f96583cbe694cebf.png" alt="" aria-hidden="true" style="display: block; width: 100%; height: 96px; margin: -2px 0">
+      <div style="position: relative; background: #FFFFFF; margin: 0 3% 0 0; padding: clamp(32px, 4vw, 56px) clamp(28px, 4vw, 60px)">
+<div aria-hidden="true" class="fedge" style="position: absolute; top: 0; bottom: 0; left: -9px; right: -9px; pointer-events: none"></div>
+<div style="position: relative; z-index: 1">
+    <div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 72px; align-items: center; justify-content: center">
+      <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center">
+        <img src="images/16eace8cbd72ef1ce3d86f416bfd501e.png" alt="Explora category filter tree: Hudba, Rock, Indie rock" style="width: 250px; height: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(14,14,18,.18)">
+        <img src="images/e27e020b9c7bbb70fb0d68b8c6e7207c.png" alt="Explora search with suggestions that tolerate typos and a visible active filter bar" style="width: 250px; height: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(14,14,18,.18)">
+      </div>
+      <div style="flex: 0 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #6A6A72">HMW #2 · Filtering, the heart of the app</span>
+        <b style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 300; letter-spacing: -0.03em">How might we recommend events by what you're actually into?</b>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2A2A30">Simple interest filtering was one of the most wanted features, and competitors don't (really) have it.</p>
+        <ul style="margin: 0; padding-left: 20px; font-size: 15.5px; line-height: 1.8; color: #2A2A30"><li>Category → genre → subgenre: Hudba → Rock → Indie rock</li><li>Colour-coded map pins with a legend</li><li>Active filters always visible, cleared in one tap</li><li>No fitting category? Create your own</li></ul>
+      </div>
+    </div>
+</div>
+      </div>
+      <img src="images/4d75cc638289f2b82e9782dedfb1be7b.png" alt="" aria-hidden="true" style="display: block; width: 100%; height: 96px; margin: -2px 0">
+      <div style="position: relative; background: #E3E8ED; margin: 0 0 0 3%; padding: clamp(32px, 4vw, 56px) clamp(28px, 4vw, 60px)">
+<div aria-hidden="true" class="fedge" style="position: absolute; top: 0; bottom: 0; left: -9px; right: -9px; pointer-events: none"></div><div aria-hidden="true" class="fcap" style="position: absolute; left: 0; right: 0; bottom: -6px; height: 16px; pointer-events: none"></div>
+<div style="position: relative; z-index: 1">
+    <div style="display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center; justify-content: center">
+      <div style="flex: 0 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <span class="mono" style="font-size: 11.5px; font-weight: 700; color: #6A6A72">HMW #3 · Easy for newcomers</span>
+        <b style="font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 300; letter-spacing: -0.03em">How might we win over people who've never tried it?</b>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2A2A30">Similar apps exist, but they're cluttered or only work once lots of people join. So the first open has to feel full and obvious.</p>
+        <ul style="margin: 0; padding-left: 20px; font-size: 15.5px; line-height: 1.8; color: #2A2A30"><li>The app opens straight on a map full of events</li><li>Main path in five steps: map → event → detail → join → invite a friend</li><li>Friends from Instagram and Facebook, sharing by link<br></li><li>Easy event creation for anybody<br></li></ul>
+      </div>
+      <img src="images/6244adf4f0c3338e526a20df283c7c12.png" alt="Explora map of Prague with event pins and a summary of 181 events nearby" style="width: 250px; height: auto; border-radius: 18px; box-shadow: 0 24px 50px rgba(14,14,18,.18)">
+    </div>
+</div>
+      </div>
+    </div>
+
+    <!-- business model -->
+    <div style="display: flex; flex-wrap: wrap-reverse; gap: 48px 88px; align-items: center; justify-content: center; position: relative; padding: 64px 0">
+      <img src="images/f1465edeb498d221d0433927758f5505.png" alt="" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); height: 120%; max-height: 980px; width: auto; opacity: .12; pointer-events: none">
+      <img src="images/9a805132b6c408fcb94a1b1841b982bf.png" alt="Explora event list with a sponsored event labelled as sponsored" style="position: relative; width: min(380px, 100%); height: auto; border-radius: 26px; box-shadow: 0 30px 60px rgba(14,14,18,.2)">
+      <div style="flex: 0 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 22px; position: relative">
+        <span class="mono" style="font-size: 13px; font-weight: 700; color: #4A6680">Business model</span>
+        <b style="font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">Free for people. Paid for by sponsored events.</b>
+        <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #2A2A30">A café hosts a board-game night and gives attendees a discount. Sponsored events are always clearly labelled.</p>
+        <div style="display: flex; flex-direction: column; border-top: 1.5px solid #1F2933">
+          <div style="display: flex; gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid rgba(31,41,51,.2)"><b style="flex: 0 0 120px; font-size: 18px; font-weight: 500">The café</b><span style="font-size: 18px; color: #2A2A30">gets new customers</span></div>
+          <div style="display: flex; gap: 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid rgba(31,41,51,.2)"><b style="flex: 0 0 120px; font-size: 18px; font-weight: 500">People</b><span style="font-size: 18px; color: #2A2A30">get a reason to go out, plus a discount</span></div>
+          <div style="display: flex; gap: 20px; align-items: baseline; padding: 14px 0"><b style="flex: 0 0 120px; font-size: 18px; font-weight: 500">Explora</b><span style="font-size: 18px; color: #2A2A30">earns revenue, while staying free for users</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="mono" style="margin: 0; font-size: 11px; color: #6A6A72; text-align: center">Screens from our hi-fi prototype · Czech UI · sample data</p>
+  </div></section><section id="contact" style="position: relative; padding: 72px 32px 0; border-top: 1.5px solid #0E0E0E; overflow: hidden">
+  <img src="images/e60e212bc43edabd96c8a093c8ceec75.png" alt="" aria-hidden="true" style="position: absolute; right: 0; bottom: 190px; height: clamp(200px, 26vw, 360px); width: auto; pointer-events: none">
+  
+  
+  <div style="max-width: 1200px; margin: 0 auto; padding-right: clamp(0px, 26vw, 400px); display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between; position: relative; z-index: 1">
+      
+    <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+      <span class="mono" style="font-size: 12px; font-weight: 700">Open to UX/UI &amp; product design internships</span>
+      <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-weight: 300; letter-spacing: -0.045em; font-size: clamp(56px, 8vw, 128px); line-height: .98">Contact me directly</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a href="mailto:ostapf63@gmail.com" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 24px; background: #0E0E0E; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 99px">ostapf63@gmail.com</a>
+        <a href="tel:+420608688546" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 24px; border: 2px solid #0E0E0E; background: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 99px">+420 608 688 546</a>
+        <a href="https://www.linkedin.com/in/ostap-franchuk-89519028b/" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 24px; border: 2px solid #0E0E0E; background: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 99px">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <div class="mono" style="max-width: 1200px; margin: 48px auto 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 11px; font-weight: 700; padding-bottom: 8px; position: relative; width: 778px; height: 5px">
+    <span>© 2026 Ostap Franchuk</span><a href="#top" style="text-decoration: none">Back to top ↑</a>
+  </div>
+  <div aria-hidden="true" style="display: flex; margin: 0 -32px; height: 190px; overflow: hidden">
+    <img src="images/90b68464fef90ccf5dc881a9a453e6f9.png" alt="" style="flex: 0 0 auto; width: max(480px, 33.4%); height: 190px; object-fit: cover; object-position: 0% 42%">
+    <img src="images/90b68464fef90ccf5dc881a9a453e6f9.png" alt="" style="flex: 0 0 auto; width: max(480px, 33.4%); height: 190px; object-fit: cover; object-position: 0% 42%">
+    <img src="images/90b68464fef90ccf5dc881a9a453e6f9.png" alt="" style="flex: 0 0 auto; width: max(480px, 33.4%); height: 190px; object-fit: cover; object-position: 0% 42%">
+  </div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8600}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { mode: 'p', sel: null, feat: 'math' }; this.globeRef = (el) => { this.globeEl = el; }; this.exploraRef = (el) => { this.exploraEl = el; }; this.globeBoxRef = (el) => { this.globeBox = el; }; }
+  componentDidMount() {
+    const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const g = this.globeEl, sec = this.exploraEl;
+      if (!g || !sec) return;
+      const r = sec.getBoundingClientRect(), vh = window.innerHeight || 800;
+      const on = r.top < vh * 0.6 && r.bottom > vh * 0.4;
+      g.style.opacity = on ? '1' : '0';
+      if (this.globeBox) this.globeBox.style.clipPath = 'inset(' + Math.max(0, r.top).toFixed(0) + 'px 0 ' + Math.max(0, vh - r.bottom).toFixed(0) + 'px 0)';
+      const deg = still ? 0 : -r.top * 0.03;
+      g.style.transform = 'translate(58%, -50%) rotate(' + deg.toFixed(2) + 'deg)';
+    };
+    this._spin = () => { if (!raf) raf = requestAnimationFrame(update); };
+    window.addEventListener('scroll', this._spin, { passive: true, capture: true });
+    window.addEventListener('resize', this._spin);
+    update();
+  }
+  componentWillUnmount() { if (this._spin) { window.removeEventListener('scroll', this._spin, { capture: true }); window.removeEventListener('resize', this._spin); } }
+  sev(v) {
+    const S = [[0,[20,163,111]],[35,[232,176,16]],[60,[238,122,60]],[85,[224,52,79]],[100,[190,30,70]]];
+    v = Math.max(0, Math.min(100, v));
+    for (let i = 1; i < S.length; i++) if (v <= S[i][0]) {
+      const a = S[i-1], b = S[i], t = (v - a[0]) / (b[0] - a[0]);
+      return 'rgb(' + a[1].map((x, k) => Math.round(x + (b[1][k] - x) * t)).join(',') + ')';
+    }
+    return 'rgb(190,30,70)';
+  }
+  model() {
+    if (this.state.mode === 'f') return {
+      nodes: [
+        { id: 'you', s: 'F', l: 'Firma', x: 171, y: 161, ja: true },
+        { id: 'cash', s: 'Hot', l: 'Hotovost', v: '760 000 Kč', x: 171, y: 91, c: '#E8B010' },
+        { id: 'revenue', s: 'Trž', l: 'Tržby', v: '1,04 mil./měs.', x: 72, y: 134, c: '#E8B010' },
+        { id: 'receivables', s: 'Poh', l: 'Pohledávky', v: '380 000 po splatnosti', x: 270, y: 134, c: '#E0344F' },
+        { id: 'loan', s: 'Úvě', l: 'Úvěr na stroje', v: '2,4 mil. · 6,9 %', x: 246, y: 228, c: '#E0344F' },
+        { id: 'spending', s: 'Nák', l: 'Náklady', v: '1,01 mil./měs.', x: 132, y: 256, c: '#EE7A3C' },
+        { id: 'demand', s: 'Pop', l: 'Poptávka', v: '−3,2 % r/r', x: 42, y: 35, f: true },
+        { id: 'inflation', s: 'Inf', l: 'Inflace', v: '2,9 %', x: 171, y: 22, f: true },
+        { id: 'eur', s: '€', l: 'Silná koruna', v: '+2,1 % vůči €', x: 300, y: 35, f: true },
+        { id: 'rates', s: '%', l: 'Sazby', v: 'ČNB 3,5 %', x: 34, y: 198, f: true },
+        { id: 'wages', s: 'Mzd', l: 'Mzdy v oboru', v: '+7,1 %', x: 50, y: 283, f: true },
+        { id: 'energy', s: 'Ene', l: 'Energie', v: '+1,8 %', x: 306, y: 283, f: true },
+      ],
+      fi: { demand: 3.2/8, inflation: 2.9/8, eur: 2.1/6, rates: 3.5/5, wages: 7.1/12, energy: 1.8/8 },
+      fw: { cash: { inflation: .6, rates: .4 }, revenue: { demand: .6, eur: .4 }, receivables: { demand: .5, rates: .5 }, loan: { rates: .85, inflation: .15 }, spending: { wages: .45, energy: .25, inflation: .3 } },
+      d: {
+        you: { e: 'FINANČNÍ KONDICE FIRMY', t: 'Truhlářství Novák s.r.o.', big: '61 · Průměrná', rows: [['Pohledávky po splatnosti', 'Vysoké', 1], ['Mzdy rostou rychleji než tržby', 'Vysoké', 1], ['Silná koruna ubírá z exportu', 'Střední', 2]], n: 'Brno · 9 zaměstnanců · 30 % tržeb z Německa. Ukázková firma.' },
+        cash: { e: 'MOJE FIRMA', t: 'Hotovost', big: '760 000 Kč', rows: [['Bezpečná rezerva', '250 000 Kč'], ['Bez úroku nad rezervou', '510 000 Kč', 1]], n: 'Volná hotovost leží bez úroku a inflace jí ubírá hodnotu.', o: 'Firemní spořicí účet nebo termínovaný vklad' },
+        revenue: { e: 'MOJE FIRMA', t: 'Tržby', big: '1,04 mil. Kč / měs.', rows: [['Meziročně', '−4 %', 1], ['Export do Německa', '30 %']], n: 'Koruna posílila o 2,1 %: za stejné zakázky v eurech přijde méně korun.', o: 'Zajistit kurz na příští zakázky' },
+        receivables: { e: 'MOJE FIRMA', t: 'Pohledávky', big: '380 000 Kč po splatnosti', rows: [['Nezaplacené faktury', '640 000 Kč'], ['Průměrná doba úhrady', '41 dní (obor 29)', 2]], n: 'Když největší odběratel zaplatí ještě později, v únoru budete asi 305 000 Kč pod rezervou.', o: 'Faktoring: 342 000 Kč do dvou dnů' },
+        loan: { e: 'MOJE ZÁVAZKY', t: 'Úvěr na stroje', big: '2,4 mil. Kč · 6,9 %', rows: [['Fixace do', '3/2027'], ['Zbývá', '5 let']], n: 'Fixace končí brzy a sazby od podpisu klesly. Na úvěr nejvíc působí sazby.', o: 'Objednat firemního bankéře' },
+        spending: { e: 'NÁKLADY FIRMY', t: 'Náklady', big: '1,01 mil. Kč / měs.', rows: [['Meziročně', '+6 %', 1], ['Mzdy a odvody', '42 %']], n: 'Náklady rostou rychleji než tržby (+6 % proti −4 %).', o: 'Kurz: ceny zakázek a marže' },
+        demand: { t: 'Poptávka', big: '−3,2 % r/r', n: 'Lidé kupují méně nábytku a rekonstrukcí. Zdroj: agregované platby kartou, ČSÚ.' },
+        inflation: { t: 'Inflace', big: '2,9 %', n: 'Zdražuje nájem, pojištění i služby a ubírá hodnotu hotovosti bez úroku. Zdroj: ČSÚ, ČNB.' },
+        eur: { t: 'Silná koruna', big: '+2,1 % vůči €', n: 'Za každé euro z Německa dostanete méně korun. Zdroj: ČNB.' },
+        rates: { t: 'Úrokové sazby', big: 'ČNB 3,5 %', n: 'Určují cenu úvěrů i to, kolik vydělá volná hotovost. Zdroj: ČNB.' },
+        wages: { t: 'Mzdy v oboru', big: '+7,1 %', n: 'Mzdy truhlářů v regionu rostou rychleji než inflace. Zdroj: ČSÚ.' },
+        energy: { t: 'Energie', big: '+1,8 %', n: 'Pohánějí stroje, sušárnu i dopravu. Zdroj: ČSÚ, ERÚ.' },
+      },
+      intro: { e: 'CO HÝBE VAŠÍ FIRMOU', t: 'Firma uprostřed', n: 'Kolem hotovost, tržby, pohledávky, úvěr a náklady. Na okraji vlivy z ekonomiky. Klepněte na cokoli.' },
+    };
+    return {
+      nodes: [
+        { id: 'ja', s: 'Já', l: 'Jana', x: 171, y: 168, ja: true },
+        { id: 'uspory', s: 'Úsp', l: 'Úspory', v: '100 000 Kč', x: 171, y: 78, c: '#EE7A3C' },
+        { id: 'hypo', s: 'Hyp', l: 'Hypotéka', v: '4,9 % do 9/2027', x: 262, y: 122, c: '#E0344F' },
+        { id: 'uver', s: 'Úvě', l: 'Úvěr', v: '180 000 Kč', x: 286, y: 210, c: '#E0344F' },
+        { id: 'vydaje', s: 'Výd', l: 'Výdaje', v: '31 400 Kč/měs.', x: 171, y: 262, c: '#E8B010' },
+        { id: 'infl', s: 'Inf', l: 'Inflace', v: '2,9 %', x: 46, y: 40, f: true },
+        { id: 'sazby', s: '%', l: 'Sazby', v: 'ČNB 3,5 %', x: 296, y: 36, f: true },
+        { id: 'potr', s: 'Pot', l: 'Potraviny', v: '+4,1 %', x: 44, y: 262, f: true },
+        { id: 'energie', s: 'Ene', l: 'Energie', v: '+1,8 %', x: 300, y: 296, f: true },
+      ],
+      fi: { infl: 2.9/8, sazby: 3.5/5, potr: 4.1/8, energie: 1.8/8 },
+      fw: { uspory: { infl: .7, sazby: .3 }, hypo: { sazby: .85, infl: .15 }, uver: { sazby: .7, infl: .3 }, vydaje: { infl: .35, potr: .35, energie: .3 } },
+      d: {
+        ja: { e: 'MOJE FINANČNÍ KONDICE', t: 'Jana, 29', big: '64 · Průměrná', rows: [['Volné peníze ztrácejí hodnotu', 'Vysoké', 1], ['Fixace končí 9/2027', 'Střední', 2]], n: 'Celkový obraz na první pohled, jako prohlídka u lékaře.' },
+        uspory: { e: 'MOJE PENÍZE', t: 'Úspory · běžný účet 0 %', big: '100 000 Kč', rows: [['Kupní síla za 12 měsíců', '97 182 Kč', 1]], n: 'Sto tisíc za rok koupí jen tolik co dnes 97 tisíc.', o: 'Spořicí účet nebo investice, jedním klepnutím' },
+        hypo: { e: 'MOJE ZÁVAZKY', t: 'Hypotéka · fixace do 9/2027', big: '21 281 Kč / měs.', rows: [['Při sazbě 5,6 % po fixaci', '22 752 Kč'], ['Rozdíl za měsíc', '+1 471 Kč', 1]], n: 'Už si to nemusí pamatovat. Banka připomene a nabídne poradce.', o: 'Objednat hypotečního poradce' },
+        uver: { e: 'MOJE ZÁVAZKY', t: 'Úvěr · 8,9 % p. a.', big: '180 000 Kč', rows: [['Splacením 60 000 Kč', '~5 340 Kč ročně', 3]], n: 'Úspory nenesou úrok, úvěr stojí 8,9 %.', o: 'Spočítat mimořádnou splátku' },
+        vydaje: { e: 'MOJE VÝDAJE', t: 'Výdaje tento měsíc', big: '31 400 Kč', rows: [['Meziročně', '+6 %', 1], ['Restaurace', '30 % (běžně 18 %)', 2]], n: 'Ceny potravin rostou rychleji než průměr.', o: 'Zdarma: kurz Rozpočet bez nudy' },
+        infl: { t: 'Inflace', big: '2,9 %', n: 'Ceny rostou a pomalu ubírají hodnotu peněz bez úroku. Zdroj: ČSÚ, ČNB.' },
+        sazby: { t: 'Úrokové sazby', big: 'ČNB 3,5 %', n: 'Zdražují hypotéky a úvěry, zvyšují výnos spoření. Zdroj: ČNB.' },
+        potr: { t: 'Ceny potravin', big: '+4,1 %', n: 'Ze stejného rozpočtu pokryjete méně. Zdroj: ČSÚ, Eurostat.' },
+        energie: { t: 'Energie', big: '+1,8 %', n: 'Promítá se do účtů za bydlení i do cen dopravy. Zdroj: ČSÚ, ERÚ.' },
+      },
+      intro: { e: 'CO HÝBE VAŠIMI PENĚZI', t: 'Vy uprostřed', n: 'Kolem vaše peníze, na okraji vlivy z ekonomiky. Čím tlustší a červenější čára, tím silnější vliv. Klepněte na cokoli.' },
+    };
+  }
+  renderVals() {
+    const m = this.model(), sel = this.state.sel;
+    const byId = {}; m.nodes.forEach((n) => { byId[n.id] = n; });
+    const vl = (t, f) => ((m.fw[t] && m.fw[t][f]) || 0) * m.fi[f] * 100;
+    const ja = m.nodes.find((n) => n.ja);
+    const E = [];
+    m.nodes.forEach((n) => { if (!n.ja && !n.f) E.push({ a: ja.id, b: n.id, w: 0 }); });
+    Object.keys(m.fw).forEach((t) => Object.keys(m.fw[t]).forEach((f) => { if (m.fw[t][f] >= .2) { const v = vl(t, f); E.push({ a: f, b: t, w: 1.2 + Math.min(1, v / 60) * 6, c: this.sev(v * 1.7), dur: Math.max(.5, 1.9 - (1.2 + Math.min(1, v / 60) * 6) * .17) }); } }));
+    const rel = new Set(sel ? [sel] : m.nodes.map((n) => n.id));
+    if (sel) E.forEach((e) => { if (e.a === sel) rel.add(e.b); if (e.b === sel) rel.add(e.a); });
+    const edges = E.filter((e) => !sel || e.a === sel || e.b === sel).map((e) => {
+      const A = byId[e.a], B = byId[e.b];
+      const dx = B.x - A.x, dy = B.y - A.y, len = Math.sqrt(dx * dx + dy * dy), ang = Math.atan2(dy, dx) * 180 / Math.PI;
+      const h = e.w || 1.4, col = e.c || 'rgba(157,182,228,.55)';
+      const bg = e.w ? 'repeating-linear-gradient(90deg,' + col + ' 0 8px,transparent 8px 15px)' : col;
+      return { cls: e.w ? 'flow' : '', style: 'position:absolute;left:' + A.x + 'px;top:' + (A.y - h / 2) + 'px;width:' + len.toFixed(1) + 'px;height:' + h.toFixed(2) + 'px;border-radius:' + h + 'px;transform-origin:0 50%;transform:rotate(' + ang.toFixed(2) + 'deg);background:' + bg + ';opacity:.9;' + (e.dur ? 'animation-duration:' + e.dur.toFixed(2) + 's;' : '') };
+    });
+    const nodes = m.nodes.map((n) => {
+      const on = rel.has(n.id), isSel = sel === n.id;
+      const size = n.ja ? 40 : n.f ? 30 : 34;
+      const ring = 'width:' + size + 'px;height:' + size + 'px;border-radius:' + (n.f ? '9px' : '50%') + ';display:grid;place-items:center;font-size:' + (n.f ? 9 : 10) + 'px;font-weight:700;color:#fff;background:' + (n.f ? '#1E2F4D' : '#26262D') + ';border:' + (n.f ? '1.5px dashed #6F9BEA' : (n.ja ? '2.5px solid #FFFFFF' : '2.5px solid ' + n.c)) + ';' + (isSel ? 'box-shadow:0 0 12px #5AA2FF;' : '');
+      return {
+        ...n, v: n.v || '', short: n.s, sel: isSel, aria: n.l + (n.v ? ', ' + n.v : ''), ring,
+        style: 'position:absolute;left:' + n.x + 'px;top:' + n.y + 'px;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:1px;background:none;border:0;padding:0;cursor:pointer;font-family:inherit;transition:opacity .25s;opacity:' + (on ? 1 : .08) + ';' + (on ? '' : 'pointer-events:none;'),
+        pick: () => this.setState({ sel: isSel ? null : n.id }),
+      };
+    });
+    const tone = (t) => t === 1 ? 'color:#FF8A8A' : t === 2 ? 'color:#FFB547' : t === 3 ? 'color:#5EE38A' : 'color:#FFFFFF';
+    let d;
+    if (!sel) d = { eyebrow: m.intro.e, title: m.intro.t, big: '', rows: [], bars: [], hasBars: false, barsTitle: '', note: m.intro.n, offer: '' };
+    else {
+      const n = byId[sel], x = m.d[sel] || {};
+      let bars = [], barsTitle = '';
+      if (n.f) {
+        const tg = Object.keys(m.fw).filter((t) => m.fw[t][sel]).map((t) => ({ t, v: vl(t, sel) })).sort((a, b) => b.v - a.v);
+        const mx = Math.max(1, ...tg.map((q) => q.v));
+        barsTitle = 'NA CO NEJVÍC PŮSOBÍ';
+        bars = tg.map((q) => ({ l: byId[q.t].l, v: q.v >= 35 ? 'silný' : q.v >= 18 ? 'střední' : 'slabý', style: 'height:100%;border-radius:3px;width:' + (q.v / mx * 100).toFixed(0) + '%;background:' + this.sev(q.v * 1.7) }));
+      } else if (!n.ja) {
+        const fs = Object.keys(m.fw[sel] || {}).map((f) => ({ f, v: vl(sel, f) })).sort((a, b) => b.v - a.v);
+        const tot = fs.reduce((s, q) => s + q.v, 0) || 1;
+        barsTitle = 'CO TO OVLIVŇUJE';
+        bars = fs.map((q) => ({ l: byId[q.f].l, v: Math.round(q.v / tot * 100) + ' %', style: 'height:100%;border-radius:3px;width:' + (q.v / tot * 100).toFixed(0) + '%;background:' + this.sev(q.v * 1.7) }));
+      }
+      d = { eyebrow: x.e || 'CO SE DĚJE · VLIV Z EKONOMIKY', title: x.t || n.l, big: x.big || '', rows: (x.rows || []).map((r) => ({ k: r[0], v: r[1], style: tone(r[2]) })), bars, hasBars: bars.length > 0, barsTitle, note: x.n || '', offer: x.o || '' };
+    }
+    const seg = (on) => 'flex:1;min-height:40px;border:0;border-radius:20px;font-family:inherit;font-weight:700;font-size:13.5px;cursor:pointer;background:' + (on ? '#0F0F13' : 'transparent') + ';color:' + (on ? '#5AA2FF' : '#FFFFFF');
+    const isP = this.state.mode === 'p';
+    const card = (on) => 'text-align:left;font-family:inherit;color:#0E0E0E;cursor:pointer;padding:26px;display:flex;flex-direction:column;gap:8px;border-radius:4px;transition:all .2s;background:' + (on ? '#FFFFFF' : 'transparent') + ';border:' + (on ? '2px solid #0E0E0E' : '1.5px solid rgba(14,14,14,.35)') + ';box-shadow:' + (on ? '6px 6px 0 #2870ED' : 'none') + ';opacity:' + (on ? 1 : .6);
+    const tab = (on) => 'min-height:44px;padding:0 22px;border:0;border-radius:99px;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;transition:all .2s;background:' + (on ? '#0E0E0E' : 'transparent') + ';color:' + (on ? '#FFFFFF' : '#0E0E0E');
+    const isMath = this.state.feat !== 'shake';
+    return {
+      globeRef: this.globeRef, exploraRef: this.exploraRef, globeBoxRef: this.globeBoxRef,
+      isMath, isShake: !isMath, tabMath: tab(isMath), tabShake: tab(!isMath), setMath: () => this.setState({ feat: 'math' }), setShake: () => this.setState({ feat: 'shake' }),
+      edges, nodes, d, hasSel: !!sel, isP, isF: !isP, segP: seg(isP), segF: seg(!isP), cardP: card(isP), cardF: card(!isP),
+      setP: () => this.setState({ mode: 'p', sel: null }),
+      setF: () => this.setState({ mode: 'f', sel: null }),
+      clear: () => this.setState({ sel: null }),
+    };
+  }
+}
+</script>
+</body>
+</html>
